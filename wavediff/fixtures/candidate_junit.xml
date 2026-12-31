@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<testsuites>
+  <testsuite name="wavediff_fixture_suite" tests="8">
+    <testcase name="test_fifo_basic_write" classname="fixture"/>
+    <testcase name="test_fifo_basic_read" classname="fixture"/>
+    <testcase name="test_fifo_full_flag" classname="fixture">
+      <failure message="fifo_full did not assert at expected time">fifo_full did not assert at expected time</failure>
+    </testcase>
+    <testcase name="test_fifo_empty_flag" classname="fixture"/>
+    <testcase name="test_counter_increment" classname="fixture"/>
+    <testcase name="test_counter_reset" classname="fixture"/>
+    <testcase name="test_uart_tx_byte" classname="fixture">
+      <failure message="timeout waiting for TX ready">timeout waiting for TX ready</failure>
+    </testcase>
+    <testcase name="test_fifo_data_integrity" classname="fixture">
+      <failure message="data_out mismatch at time 350 ns">data_out mismatch at time 350 ns</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
